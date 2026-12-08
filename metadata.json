@@ -1,0 +1,6 @@
+{
+  "name": "SchemaBridge Workbench",
+  "description": "Enterprise Integration & Data Mapping Workbench for schema alignment, transformation rules, SME citations, and risk validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
